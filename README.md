@@ -227,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/adityamathur456/LeetCode/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/adityamathur456/LeetCode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/adityamathur456/LeetCode/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/adityamathur456/LeetCode/tree/master/0035-search-insert-position) |
@@ -562,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/adityamathur456/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/adityamathur456/LeetCode/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/adityamathur456/LeetCode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/adityamathur456/LeetCode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/adityamathur456/LeetCode/tree/master/0075-sort-colors) |
@@ -664,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/adityamathur456/LeetCode/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/adityamathur456/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0135-candy](https://github.com/adityamathur456/LeetCode/tree/master/0135-candy) |
 | [0397-integer-replacement](https://github.com/adityamathur456/LeetCode/tree/master/0397-integer-replacement) |
